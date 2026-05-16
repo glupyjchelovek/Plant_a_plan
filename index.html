@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PLANT A PLAN 🌿</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="app">
+  <div class="ui-panel">
+    <div class="ui-title">✦ PLANT A PLAN ✦</div>
+    <div class="stats-row">
+      <div class="stat-box">TASKS <span id="sc-t">0</span></div>
+      <div class="stat-box">DONE <span id="sc-d">0</span></div>
+      <div class="stat-box">FLOWERS <span id="sc-f">0</span></div>
+    </div>
+    <div class="add-bar">
+      <input id="ti" type="text" placeholder="Новая задача..." />
+      <select id="ci">
+        <option value="work">💼 Работа</option>
+        <option value="personal">💜 Личное</option>
+        <option value="home">🏠 Дом</option>
+        <option value="health">💚 Здоровье</option>
+        <option value="study">📚 Учёба</option>
+      </select>
+      <button class="btn-add" onclick="addTask()">+ ADD</button>
+    </div>
+    <div class="tabs">
+      <button class="tab active" onclick="filt('all', this)">ALL</button>
+      <button class="tab" onclick="filt('work', this)">💼</button>
+      <button class="tab" onclick="filt('personal', this)">💜</button>
+      <button class="tab" onclick="filt('home', this)">🏠</button>
+      <button class="tab" onclick="filt('health', this)">💚</button>
+      <button class="tab" onclick="filt('study', this)">📚</button>
+    </div>
+    <div id="tasks"></div>
+  </div>
+
+  <div class="garden-outer">
+    <canvas id="gc" width="660" height="420"></canvas>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
